@@ -1,11 +1,11 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.3.5');
+    define('HERBERT_BAYER_VERSION', '0.3.6');
 }
 
-// Une seule URL pour les deux familles, sinon Bunny Fonts ignore la seconde.
-define('HERBERT_BAYER_FONTS_URL', 'https://fonts.bunny.net/css?family=work-sans:400,600,700|source-serif-4:400,600&display=swap');
+// Polices hébergées avec le thème : aucun service extérieur n'est contacté.
+define('HERBERT_BAYER_FONTS_CSS', 'fonts/fonts.css');
 
 if (!isset($content_width)) {
     $content_width = 720;
@@ -20,7 +20,7 @@ function herbert_bayer_setup(): void
     add_theme_support('post-thumbnails');
     add_theme_support('responsive-embeds');
     add_theme_support('editor-styles');
-    add_editor_style([HERBERT_BAYER_FONTS_URL, 'style.css']);
+    add_editor_style([HERBERT_BAYER_FONTS_CSS, 'style.css']);
     add_theme_support('html5', [
         'search-form',
         'comment-form',
@@ -39,7 +39,12 @@ add_action('after_setup_theme', 'herbert_bayer_setup');
 
 function herbert_bayer_enqueue_assets(): void
 {
-    wp_enqueue_style('herbert-bayer-fonts', HERBERT_BAYER_FONTS_URL, [], null);
+    wp_enqueue_style(
+        'herbert-bayer-fonts',
+        get_template_directory_uri() . '/' . HERBERT_BAYER_FONTS_CSS,
+        [],
+        HERBERT_BAYER_VERSION
+    );
 
     wp_enqueue_style(
         'herbert-bayer-style',
@@ -49,19 +54,6 @@ function herbert_bayer_enqueue_assets(): void
     );
 }
 add_action('wp_enqueue_scripts', 'herbert_bayer_enqueue_assets');
-
-function herbert_bayer_resource_hints(array $urls, string $relation_type): array
-{
-    if ('preconnect' === $relation_type) {
-        $urls[] = [
-            'href' => 'https://fonts.bunny.net',
-            'crossorigin',
-        ];
-    }
-
-    return $urls;
-}
-add_filter('wp_resource_hints', 'herbert_bayer_resource_hints', 10, 2);
 
 function herbert_bayer_nav_fallback(): void
 {

@@ -10,7 +10,7 @@ Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.1 AA) et sa
 - Aucun JavaScript : menu et navigation utilisables sans script.
 - Accessibilité visée : WCAG 2.1 AA (hiérarchie des titres, lien d'évitement, focus visible, contrastes vérifiés, textes cachés pour lecteurs d'écran).
 - HTML sémantique : un seul `h1` par page, dates en `<time datetime>`, flux RSS déclarés.
-- Typographie : Work Sans et Source Serif 4, chargées depuis [Bunny Fonts](https://fonts.bunny.net).
+- Typographie : Work Sans et Source Serif 4, hébergées avec le thème (dossier `fonts/`, sous-ensembles latin et latin-ext) : aucun service extérieur n'est contacté.
 - Textes de l'interface en français.
 - Un menu (« Menu principal ») et une barre latérale ; sans widget, la mise en page passe sur une colonne.
 - Images à la une et intégrations responsives.
@@ -39,5 +39,7 @@ Réglage conseillé : format de date `j F Y` (*Réglages > Général*).
 ## Licence
 
 GNU General Public License v2 ou ultérieure. Voir [LICENSE](LICENSE).
+
+Les polices du dossier `fonts/` sont sous licence SIL Open Font License 1.1 : Work Sans (The Work Sans Project Authors) et Source Serif 4 (Adobe). Voir `fonts/OFL-*.txt`.
 
 Auteur : Baudouin — [somebaudy.com](https://somebaudy.com)
