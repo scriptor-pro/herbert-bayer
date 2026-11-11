@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.3.7');
+    define('HERBERT_BAYER_VERSION', '0.4.0');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.
@@ -32,7 +32,7 @@ function herbert_bayer_setup(): void
     ]);
 
     register_nav_menus([
-        'primary' => __('Menu principal', 'herbert-bayer'),
+        'primary' => __('Primary Menu', 'herbert-bayer'),
     ]);
 }
 add_action('after_setup_theme', 'herbert_bayer_setup');
@@ -67,9 +67,9 @@ function herbert_bayer_nav_fallback(): void
 function herbert_bayer_widgets_init(): void
 {
     register_sidebar([
-        'name' => __('Barre latérale', 'herbert-bayer'),
+        'name' => __('Sidebar', 'herbert-bayer'),
         'id' => 'sidebar-1',
-        'description' => __('Widgets de la barre latérale.', 'herbert-bayer'),
+        'description' => __('Add widgets here.', 'herbert-bayer'),
         'before_widget' => '<section id="%1$s" class="widget %2$s">',
         'after_widget' => '</section>',
         'before_title' => '<h2 class="widget-title">',
@@ -88,6 +88,19 @@ function herbert_bayer_body_classes(array $classes): array
     return $classes;
 }
 add_filter('body_class', 'herbert_bayer_body_classes');
+
+// Mention écrite des articles épinglés : la couleur du filet ne suffit pas.
+function herbert_bayer_sticky_label(): void
+{
+    if (!is_sticky() || !is_home() || is_paged()) {
+        return;
+    }
+
+    printf(
+        '<span class="sticky-label">%1$s</span><span aria-hidden="true"> · </span>',
+        esc_html__('Featured', 'herbert-bayer')
+    );
+}
 
 function herbert_bayer_posted_on(): void
 {
@@ -108,7 +121,7 @@ function herbert_bayer_posted_by(): void
 
     printf(
         '<span class="byline"><span aria-hidden="true"> · </span>%1$s <a href="%2$s" rel="author">%3$s</a></span>',
-        esc_html__('par', 'herbert-bayer'),
+        esc_html__('by', 'herbert-bayer'),
         esc_url(get_author_posts_url((int) get_the_author_meta('ID'))),
         esc_html(get_the_author())
     );
@@ -136,8 +149,8 @@ function herbert_bayer_untitled_post_title(string $title, $post_id = 0): string
     }
 
     return sprintf(
-        /* translators: %s: date de publication de l'article. */
-        __('Billet du %s', 'herbert-bayer'),
+        /* translators: %s: post publication date. */
+        __('Post from %s', 'herbert-bayer'),
         get_the_date('', $post_id)
     );
 }
@@ -156,15 +169,15 @@ function herbert_bayer_entry_footer(): void
     if ($categories) {
         printf(
             '<p class="cat-links"><span class="entry-footer-label">%1$s</span> %2$s</p>',
-            esc_html__('Catégories :', 'herbert-bayer'),
-            $categories // Déjà échappé par WordPress.
+            esc_html__('Categories:', 'herbert-bayer'),
+            wp_kses_post($categories)
         );
     }
     if ($tags) {
         printf(
             '<p class="tags-links"><span class="entry-footer-label">%1$s</span> %2$s</p>',
-            esc_html__('Étiquettes :', 'herbert-bayer'),
-            $tags // Déjà échappé par WordPress.
+            esc_html__('Tags:', 'herbert-bayer'),
+            wp_kses_post($tags)
         );
     }
     echo '</footer>';
@@ -173,9 +186,9 @@ function herbert_bayer_entry_footer(): void
 function herbert_bayer_post_navigation(): void
 {
     the_post_navigation([
-        'prev_text' => '<span class="nav-subtitle">' . esc_html__('Article précédent', 'herbert-bayer') . '</span> <span class="nav-title">%title</span>',
-        'next_text' => '<span class="nav-subtitle">' . esc_html__('Article suivant', 'herbert-bayer') . '</span> <span class="nav-title">%title</span>',
-        'aria_label' => __('Articles voisins', 'herbert-bayer'),
-        'screen_reader_text' => __('Navigation entre les articles', 'herbert-bayer'),
+        'prev_text' => '<span class="nav-subtitle">' . esc_html__('Previous post', 'herbert-bayer') . '</span> <span class="nav-title">%title</span>',
+        'next_text' => '<span class="nav-subtitle">' . esc_html__('Next post', 'herbert-bayer') . '</span> <span class="nav-title">%title</span>',
+        'aria_label' => __('Adjacent posts', 'herbert-bayer'),
+        'screen_reader_text' => __('Post navigation', 'herbert-bayer'),
     ]);
 }

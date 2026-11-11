@@ -7,7 +7,7 @@
       // Lien vers la page désignée dans Réglages > Confidentialité (rien si aucune page publiée).
       $herbert_bayer_vie_privee = get_the_privacy_policy_link();
       if ($herbert_bayer_vie_privee) {
-          echo ' &middot; ' . $herbert_bayer_vie_privee;
+          echo ' &middot; ' . wp_kses_post($herbert_bayer_vie_privee);
       }
     ?></p>
     <?php get_search_form(); ?>

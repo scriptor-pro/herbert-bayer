@@ -1,7 +1,7 @@
 <?php
 ?>
 <section class="notice">
-  <h2 class="entry-title"><?php esc_html_e('Aucun contenu trouvé', 'herbert-bayer'); ?></h2>
-  <p><?php esc_html_e('Essayez une autre recherche ou revenez plus tard.', 'herbert-bayer'); ?></p>
+  <h2 class="entry-title"><?php esc_html_e('Nothing found', 'herbert-bayer'); ?></h2>
+  <p><?php esc_html_e('Try another search or come back later.', 'herbert-bayer'); ?></p>
   <?php get_search_form(); ?>
 </section>

@@ -7,9 +7,11 @@ if (post_password_required()) {
   <?php if (have_comments()) : ?>
     <h2 class="comments-title">
       <?php
+      $herbert_bayer_comment_count = get_comments_number();
       printf(
-          esc_html(_nx('Un commentaire', '%1$s commentaires', get_comments_number(), 'titre des commentaires', 'herbert-bayer')),
-          number_format_i18n(get_comments_number())
+          /* translators: %1$s: number of comments. */
+          esc_html(_nx('%1$s comment', '%1$s comments', $herbert_bayer_comment_count, 'comments title', 'herbert-bayer')),
+          esc_html(number_format_i18n($herbert_bayer_comment_count))
       );
       ?>
     </h2>
@@ -30,7 +32,7 @@ if (post_password_required()) {
   <?php
   if (!comments_open() && get_comments_number()) :
       ?>
-    <p class="comments-closed"><?php esc_html_e('Les commentaires sont fermés.', 'herbert-bayer'); ?></p>
+    <p class="comments-closed"><?php esc_html_e('Comments are closed.', 'herbert-bayer'); ?></p>
   <?php endif; ?>
 
   <?php

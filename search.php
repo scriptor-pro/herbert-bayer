@@ -5,8 +5,8 @@ get_header();
   <h1 class="entry-title">
     <?php
     printf(
-        /* translators: %s: termes recherchés. */
-        esc_html__('Résultats de recherche pour : %s', 'herbert-bayer'),
+        /* translators: %s: search query. */
+        esc_html__('Search results for: %s', 'herbert-bayer'),
         '<span>' . esc_html(get_search_query()) . '</span>'
     );
     ?>

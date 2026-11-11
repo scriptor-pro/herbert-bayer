@@ -11,23 +11,25 @@ Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.1 AA) et sa
 - Accessibilité visée : WCAG 2.1 AA (hiérarchie des titres, lien d'évitement, focus visible, contrastes vérifiés, textes cachés pour lecteurs d'écran).
 - HTML sémantique : un seul `h1` par page, dates en `<time datetime>`, flux RSS déclarés.
 - Typographie : Work Sans et Source Serif 4, hébergées avec le thème (dossier `fonts/`, sous-ensembles latin et latin-ext) : aucun service extérieur n'est contacté.
-- Textes de l'interface en français.
+- Textes de l'interface en anglais, traduction française incluse (dossier `languages/`).
 - Un menu (« Menu principal ») et une barre latérale ; sans widget, la mise en page passe sur une colonne.
 - Images à la une et intégrations responsives.
 - Lien vers la page de confidentialité dans le pied de page (page désignée dans *Réglages > Confidentialité*).
 - Signature des articles (« par Auteur », avec lien vers la page de l'auteur).
-- Articles sans titre : titre de remplacement « Billet du *date* », qui sert de titre principal et de lien dans les listes (le titre enregistré n'est pas modifié).
+- Articles sans titre : titre de remplacement « Billet du *date* » (« Post from *date* » en anglais), qui sert de titre principal et de lien dans les listes (le titre enregistré n'est pas modifié).
 
 ## Prérequis
 
-- WordPress récent (testé avec l'image Docker officielle `wordpress`).
-- PHP 7.4 ou plus (testé sous PHP 8).
+- WordPress 6.5 ou plus (testé avec WordPress 7.1).
+- PHP 7.4 ou plus (testé sous PHP 8.3 et 8.5).
 
 ## Installation
 
 1. Télécharger `herbert-bayer-x.y.z.zip` depuis la page [Releases](https://github.com/scriptor-pro/herbert-bayer/releases).
 2. Dans WordPress : *Apparence > Thèmes > Ajouter > Téléverser un thème*, choisir le fichier .zip, puis *Activer*.
 3. Rattacher un menu à l'emplacement « Menu principal » (*Apparence > Menus*).
+
+La traduction française s'applique d'elle-même si la langue du site est le français.
 
 Réglage conseillé : format de date `j F Y` (*Réglages > Général*).
 

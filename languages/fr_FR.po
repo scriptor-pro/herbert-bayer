@@ -1,0 +1,137 @@
+# Traduction française du thème Herbert Bayer.
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Herbert Bayer 0.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/herbert-bayer\n"
+"POT-Creation-Date: 2026-11-11T08:42:49+00:00\n"
+"PO-Revision-Date: 2026-11-11 12:00+0100\n"
+"Last-Translator: Baudouin\n"
+"Language-Team: Français\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: herbert-bayer\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Herbert Bayer"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/scriptor-pro/herbert-bayer"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted "
+"Work Sans and Source Serif 4 fonts, no JavaScript, one primary menu and an "
+"optional sidebar: without widgets, the layout switches to a single column."
+msgstr ""
+"Thème classique minimal et accessible, d’inspiration Bauhaus. Polices Work "
+"Sans et Source Serif 4 hébergées avec le thème, aucun JavaScript, un menu "
+"principal et une barre latérale facultative : sans widget, la mise en page "
+"passe sur une colonne."
+
+#. Author of the theme
+#: style.css
+msgid "Baudouin"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://somebaudy.com"
+msgstr ""
+
+#: 404.php:5
+msgid "Page not found"
+msgstr "Page introuvable"
+
+#: 404.php:6
+msgid "Try a search or go back to the home page."
+msgstr "Essayez une recherche ou revenez à l’accueil."
+
+#. translators: %1$s: number of comments.
+#: comments.php:13
+#, php-format
+msgctxt "comments title"
+msgid "%1$s comment"
+msgid_plural "%1$s comments"
+msgstr[0] "Un commentaire"
+msgstr[1] "%1$s commentaires"
+
+#: comments.php:35
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#: functions.php:35 header.php:20
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: functions.php:70 sidebar.php:6
+msgid "Sidebar"
+msgstr "Barre latérale"
+
+#: functions.php:72
+msgid "Add widgets here."
+msgstr "Widgets de la barre latérale."
+
+#: functions.php:101
+msgid "Featured"
+msgstr "À la une"
+
+#: functions.php:124
+msgid "by"
+msgstr "par"
+
+#. translators: %s: post publication date.
+#: functions.php:153
+#, php-format
+msgid "Post from %s"
+msgstr "Billet du %s"
+
+#: functions.php:172
+msgid "Categories:"
+msgstr "Catégories :"
+
+#: functions.php:179
+msgid "Tags:"
+msgstr "Étiquettes :"
+
+#: functions.php:189
+msgid "Previous post"
+msgstr "Article précédent"
+
+#: functions.php:190
+msgid "Next post"
+msgstr "Article suivant"
+
+#: functions.php:191
+msgid "Adjacent posts"
+msgstr "Articles voisins"
+
+#: functions.php:192
+msgid "Post navigation"
+msgstr "Navigation entre les articles"
+
+#: header.php:11
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+#. translators: %s: search query.
+#: search.php:9
+#, php-format
+msgid "Search results for: %s"
+msgstr "Résultats de recherche pour : %s"
+
+#: template-parts/content-none.php:4
+msgid "Nothing found"
+msgstr "Aucun contenu trouvé"
+
+#: template-parts/content-none.php:5
+msgid "Try another search or come back later."
+msgstr "Essayez une autre recherche ou revenez plus tard."

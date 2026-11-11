@@ -3,12 +3,15 @@ Theme Name: Herbert Bayer
 Theme URI: https://github.com/scriptor-pro/herbert-bayer
 Author: Baudouin
 Author URI: https://somebaudy.com
-Description: Thème classique Bauhaus, accessible et minimal.
-Version: 0.3.7
+Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
+Version: 0.4.0
+Requires at least: 6.5
+Tested up to: 7.1
+Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: herbert-bayer
-Tags: accessibility-ready, custom-menu, featured-images, translation-ready
+Tags: blog, one-column, two-columns, right-sidebar, accessibility-ready, custom-menu, featured-images, translation-ready
 */
 
 :root {
@@ -487,6 +490,63 @@ input[type="submit"]:hover {
   border-left: 6px solid var(--color-primary-yellow);
 }
 
+/* Classes générées par WordPress dans les contenus. */
+.alignleft {
+  float: left;
+  margin: 0 var(--space-2) var(--space-2) 0;
+}
+
+.alignright {
+  float: right;
+  margin: 0 0 var(--space-2) var(--space-2);
+}
+
+.aligncenter {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wp-caption {
+  max-width: 100%;
+  margin-bottom: var(--space-2);
+}
+
+.wp-caption img {
+  display: block;
+}
+
+.wp-caption-text,
+.gallery-caption {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  margin-top: var(--space-1);
+}
+
+/* Les images flottantes ne débordent pas de l'article. */
+.entry-content::after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+/* Article épinglé : filet jaune au lieu du rouge, et mention « Featured ». */
+.sticky .content-header {
+  border-left-color: var(--color-primary-yellow);
+}
+
+.sticky-label {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Commentaires de l'auteur de l'article : filet rouge et plus épais. */
+.comment-list li.bypostauthor {
+  border-left-color: var(--color-primary-red);
+  border-left-width: 8px;
+}
+
 .screen-reader-text {
   border: 0;
   clip: rect(1px, 1px, 1px, 1px);
@@ -561,6 +621,12 @@ input[type="submit"]:hover {
 }
 
 @media (max-width: 480px) {
+  .alignleft,
+  .alignright {
+    float: none;
+    margin: 0 0 var(--space-2);
+  }
+
   .site-nav ul {
     width: 100%;
   }
