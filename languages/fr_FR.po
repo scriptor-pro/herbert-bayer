@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Herbert Bayer 0.4.0\n"
+"Project-Id-Version: Herbert Bayer 0.4.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/herbert-bayer\n"
-"POT-Creation-Date: 2026-11-11T08:42:49+00:00\n"
+"POT-Creation-Date: 2026-11-11T09:16:14+00:00\n"
 "PO-Revision-Date: 2026-11-11 12:00+0100\n"
 "Last-Translator: Baudouin\n"
 "Language-Team: Français\n"
@@ -72,51 +72,67 @@ msgstr "Les commentaires sont fermés."
 msgid "Primary Menu"
 msgstr "Menu principal"
 
-#: functions.php:70 sidebar.php:6
+#: functions.php:89 sidebar.php:6
 msgid "Sidebar"
 msgstr "Barre latérale"
 
-#: functions.php:72
+#: functions.php:91
 msgid "Add widgets here."
 msgstr "Widgets de la barre latérale."
 
-#: functions.php:101
+#: functions.php:120
 msgid "Featured"
 msgstr "À la une"
 
-#: functions.php:124
+#: functions.php:143
 msgid "by"
 msgstr "par"
 
 #. translators: %s: post publication date.
-#: functions.php:153
+#: functions.php:172
 #, php-format
 msgid "Post from %s"
 msgstr "Billet du %s"
 
-#: functions.php:172
+#: functions.php:191
 msgid "Categories:"
 msgstr "Catégories :"
 
-#: functions.php:179
+#: functions.php:198
 msgid "Tags:"
 msgstr "Étiquettes :"
 
-#: functions.php:189
+#: functions.php:208
 msgid "Previous post"
 msgstr "Article précédent"
 
-#: functions.php:190
+#: functions.php:209
 msgid "Next post"
 msgstr "Article suivant"
 
-#: functions.php:191
+#: functions.php:210
 msgid "Adjacent posts"
 msgstr "Articles voisins"
 
-#: functions.php:192
+#: functions.php:211
 msgid "Post navigation"
 msgstr "Navigation entre les articles"
+
+#: functions.php:224
+msgid "Newer posts"
+msgstr "Articles plus récents"
+
+#: functions.php:225
+msgid "Older posts"
+msgstr "Articles plus anciens"
+
+#: functions.php:226
+msgid "Posts"
+msgstr "Articles"
+
+#: functions.php:227
+msgid "Posts navigation"
+msgstr "Navigation des articles"
 
 #: header.php:11
 msgid "Skip to content"

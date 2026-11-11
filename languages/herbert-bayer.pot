@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Herbert Bayer 0.4.0\n"
+"Project-Id-Version: Herbert Bayer 0.4.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/herbert-bayer\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-11T08:42:49+00:00\n"
+"POT-Creation-Date: 2026-11-11T09:16:14+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: herbert-bayer\n"
@@ -65,51 +65,67 @@ msgstr ""
 msgid "Primary Menu"
 msgstr ""
 
-#: functions.php:70
+#: functions.php:89
 #: sidebar.php:6
 msgid "Sidebar"
 msgstr ""
 
-#: functions.php:72
+#: functions.php:91
 msgid "Add widgets here."
 msgstr ""
 
-#: functions.php:101
+#: functions.php:120
 msgid "Featured"
 msgstr ""
 
-#: functions.php:124
+#: functions.php:143
 msgid "by"
 msgstr ""
 
 #. translators: %s: post publication date.
-#: functions.php:153
+#: functions.php:172
 #, php-format
 msgid "Post from %s"
 msgstr ""
 
-#: functions.php:172
+#: functions.php:191
 msgid "Categories:"
 msgstr ""
 
-#: functions.php:179
+#: functions.php:198
 msgid "Tags:"
 msgstr ""
 
-#: functions.php:189
+#: functions.php:208
 msgid "Previous post"
 msgstr ""
 
-#: functions.php:190
+#: functions.php:209
 msgid "Next post"
 msgstr ""
 
-#: functions.php:191
+#: functions.php:210
 msgid "Adjacent posts"
 msgstr ""
 
-#: functions.php:192
+#: functions.php:211
 msgid "Post navigation"
+msgstr ""
+
+#: functions.php:224
+msgid "Newer posts"
+msgstr ""
+
+#: functions.php:225
+msgid "Older posts"
+msgstr ""
+
+#: functions.php:226
+msgid "Posts"
+msgstr ""
+
+#: functions.php:227
+msgid "Posts navigation"
 msgstr ""
 
 #: header.php:11

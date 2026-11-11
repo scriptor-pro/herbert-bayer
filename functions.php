@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.4.0');
+    define('HERBERT_BAYER_VERSION', '0.4.1');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.
@@ -54,6 +54,25 @@ function herbert_bayer_enqueue_assets(): void
     );
 }
 add_action('wp_enqueue_scripts', 'herbert_bayer_enqueue_assets');
+
+/*
+ * Précharge les deux fichiers de police affichés en premier (texte courant et
+ * titres) : le texte s'affiche plus tôt, sans changement de police visible.
+ */
+function herbert_bayer_preload_fonts(): void
+{
+    $fonts = [
+        'work-sans-latin-400-normal.woff2',
+        'source-serif-4-latin-600-normal.woff2',
+    ];
+    foreach ($fonts as $font) {
+        printf(
+            '<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n",
+            esc_url(get_template_directory_uri() . '/fonts/' . $font)
+        );
+    }
+}
+add_action('wp_head', 'herbert_bayer_preload_fonts', 1);
 
 function herbert_bayer_nav_fallback(): void
 {
@@ -190,5 +209,21 @@ function herbert_bayer_post_navigation(): void
         'next_text' => '<span class="nav-subtitle">' . esc_html__('Next post', 'herbert-bayer') . '</span> <span class="nav-title">%title</span>',
         'aria_label' => __('Adjacent posts', 'herbert-bayer'),
         'screen_reader_text' => __('Post navigation', 'herbert-bayer'),
+    ]);
+}
+
+/*
+ * Pagination numérotée des listes d'articles : chaque page mène directement aux
+ * pages voisines, à la première et à la dernière. Les lecteurs comme les robots
+ * atteignent les anciens articles en quelques clics au lieu de centaines.
+ */
+function herbert_bayer_posts_pagination(): void
+{
+    the_posts_pagination([
+        'mid_size' => 2,
+        'prev_text' => esc_html__('Newer posts', 'herbert-bayer'),
+        'next_text' => esc_html__('Older posts', 'herbert-bayer'),
+        'aria_label' => __('Posts', 'herbert-bayer'),
+        'screen_reader_text' => __('Posts navigation', 'herbert-bayer'),
     ]);
 }

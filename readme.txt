@@ -3,7 +3,7 @@ Contributors: baudouinvh
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -40,6 +40,10 @@ No. The theme does not track visitors, set cookies or contact any external servi
 The sidebar only appears when it contains widgets (Appearance > Widgets).
 
 == Changelog ==
+
+= 0.4.1 =
+* Numbered pagination on the blog, archives and search results: older posts are a few clicks away instead of hundreds.
+* Preload of the two main font files (body text and titles).
 
 = 0.4.0 =
 * English source strings, with a bundled French translation.

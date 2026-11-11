@@ -14,7 +14,7 @@ get_header();
             the_post();
             get_template_part('template-parts/content');
         endwhile;
-        the_posts_navigation();
+        herbert_bayer_posts_pagination();
     else :
         get_template_part('template-parts/content', 'none');
     endif;
