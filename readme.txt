@@ -47,6 +47,7 @@ The sidebar only appears when it contains widgets (Appearance > Widgets).
 * Styles for WordPress content classes (alignments, captions, sticky posts, post author comments).
 * Sticky posts are labelled "Featured" on the blog home page, not only marked by colour.
 * Stricter output escaping.
+* Sidebar: border and inner spacing on all four sides (the button touched the right edge).
 
 = 0.3.7 =
 * Link to the privacy policy page in the footer.
