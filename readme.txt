@@ -3,7 +3,7 @@ Contributors: baudouinvh
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.1
+Stable tag: 0.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,7 +13,7 @@ A minimal, accessible classic theme inspired by the Bauhaus.
 
 Herbert Bayer is a classic (PHP) theme for blogs and personal writing, inspired by the Bauhaus: a strict grid, the three primary colours used as accents, and functional typography.
 
-* No JavaScript: menu and navigation work without scripts.
+* No JavaScript of its own: menu and navigation work without scripts. Only the WordPress comment-reply script is loaded, on posts with threaded comments open.
 * Accessibility: skip link, visible focus, one `h1` per page, checked colour contrast (WCAG 2.1 AA).
 * Self-hosted fonts (Work Sans and Source Serif 4, Latin and Latin Extended subsets): no external service is contacted.
 * One primary menu and an optional sidebar. Without widgets, the layout switches to a single column.
@@ -40,6 +40,14 @@ No. The theme does not track visitors, set cookies or contact any external servi
 The sidebar only appears when it contains widgets (Appearance > Widgets).
 
 == Changelog ==
+
+= 0.4.2 =
+* accessibility.txt accessibility statement.
+* HTML5 markup for navigation widgets.
+* Each search form and the site footer have an accessible name.
+* Preformatted text scrolls inside its own box: the page no longer gets wider than the screen.
+* Sub-menus are always visible, as indented lists under their parent item; with sub-menus, the menu moves below the site title.
+* The WordPress comment-reply script is loaded on posts and pages with threaded comments open: the reply form moves under the comment.
 
 = 0.4.1 =
 * Numbered pagination on the blog, archives and search results: older posts are a few clicks away instead of hundreds.

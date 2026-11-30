@@ -3,8 +3,8 @@ Theme Name: Herbert Bayer
 Theme URI: https://github.com/scriptor-pro/herbert-bayer
 Author: Baudouin
 Author URI: https://somebaudy.com
-Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
-Version: 0.4.1
+Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript of its own, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
+Version: 0.4.2
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -142,10 +142,37 @@ video {
 
 .site-nav ul {
   display: flex;
-  gap: var(--space-2);
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+/*
+ * Sous-menus toujours visibles (pas de menu déroulant, pas de JavaScript) :
+ * listes verticales sous leur parent, décalées et marquées d'un filet à
+ * gauche à chaque niveau. Rien n'est caché, au clavier comme à la souris.
+ */
+.site-nav ul ul {
+  display: block;
+  margin-top: 0.4rem;
+  padding-left: var(--space-1);
+  border-left: 2px solid var(--color-border);
+}
+
+.site-nav ul ul li + li {
+  margin-top: 0.3rem;
+}
+
+.site-nav ul ul a {
+  font-weight: 400;
+}
+
+/* Avec des sous-menus, le menu passe sous le titre du site et prend toute la largeur. */
+.site-header:has(.site-nav ul ul) {
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .site-nav a {
@@ -395,6 +422,12 @@ video {
   background: #f2f2f2;
   padding: var(--space-1);
   border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+/* Un <pre> sans bloc défile dans son cadre : la page ne s'élargit pas. */
+pre {
+  max-width: 100%;
   overflow-x: auto;
 }
 

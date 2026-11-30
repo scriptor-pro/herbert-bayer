@@ -1,0 +1,38 @@
+=== Accessibility Statement ===
+
+Herbert Bayer is built to be usable with a keyboard, a screen reader, browser zoom and high text sizes. It aims to meet the WordPress accessibility-ready requirements and WCAG 2.2 level AA. Accessibility is checked during development and before each release.
+
+== Quick Information ==
+
+Accessibility audit completed: No
+
+== Testing Tools and Methodology ==
+
+Each release is tested by hand on the WordPress theme unit test data:
+
+* Keyboard only: every link, menu item, form field and button can be reached and used with Tab, Shift+Tab and Enter, in a logical order, with a visible focus outline.
+* Skip link: the "Skip to content" link is the first focusable element and moves focus to the main content.
+* Zoom and reflow: pages are checked at 200% zoom and at 320 CSS pixels wide, without horizontal scrolling of the page.
+* Colour contrast: text, links, focus outlines and buttons are checked against WCAG 2.2 AA contrast ratios.
+* Structure: one h1 per page, a logical heading order, and named landmark regions (header navigation, main content, sidebar, footer, search forms).
+* Debugging: WordPress is run with WP_DEBUG on, to catch PHP notices and errors.
+
+== Screen Reader Text Class ==
+
+The theme uses the `.screen-reader-text` class for text that is hidden visually but read by screen readers.
+
+== Accessibility Features ==
+
+* No JavaScript of its own: the menu, sub-menus and all navigation work without scripts. Replying to a comment also works without JavaScript (the page reloads).
+* Self-hosted fonts: no text appears late because of an external font service.
+* Featured (sticky) posts are labelled in text, not only marked by colour.
+* Posts without a title get a readable replacement title ("Post from <date>"), so every link in a list has a name.
+* Each search form has its own accessible name (footer, sidebar, "page not found" and "nothing found" pages).
+
+== Accessibility Help Contact ==
+
+Ask questions about the theme's accessibility at [GitHub issues](https://github.com/scriptor-pro/herbert-bayer/issues).
+
+== Where to Report Issues ==
+
+Report accessibility problems at [GitHub issues](https://github.com/scriptor-pro/herbert-bayer/issues).

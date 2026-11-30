@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.4.1');
+    define('HERBERT_BAYER_VERSION', '0.4.2');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.
@@ -29,6 +29,7 @@ function herbert_bayer_setup(): void
         'caption',
         'style',
         'script',
+        'navigation-widgets',
     ]);
 
     register_nav_menus([
@@ -52,6 +53,12 @@ function herbert_bayer_enqueue_assets(): void
         ['herbert-bayer-fonts'],
         HERBERT_BAYER_VERSION
     );
+
+    // Script de WordPress (pas du thème) : place le formulaire sous le commentaire
+    // auquel on répond. Sans JavaScript, le lien Répondre recharge la page.
+    if (is_singular() && comments_open() && get_option('thread_comments')) {
+        wp_enqueue_script('comment-reply');
+    }
 }
 add_action('wp_enqueue_scripts', 'herbert_bayer_enqueue_assets');
 
@@ -227,3 +234,18 @@ function herbert_bayer_posts_pagination(): void
         'screen_reader_text' => __('Posts navigation', 'herbert-bayer'),
     ]);
 }
+
+/*
+ * Nom accessible par défaut des formulaires de recherche qui n'en reçoivent pas
+ * (widget Recherche de la barre latérale) : chaque landmark de recherche d'une
+ * page garde ainsi un nom distinct de celui du pied de page.
+ */
+function herbert_bayer_search_form_args(array $args): array
+{
+    if (empty($args['aria_label'])) {
+        $args['aria_label'] = __('Sidebar', 'herbert-bayer');
+    }
+
+    return $args;
+}
+add_filter('search_form_args', 'herbert_bayer_search_form_args');

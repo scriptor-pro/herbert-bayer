@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Herbert Bayer 0.4.1\n"
+"Project-Id-Version: Herbert Bayer 0.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/herbert-bayer\n"
-"POT-Creation-Date: 2026-11-11T09:16:14+00:00\n"
+"POT-Creation-Date: 2026-11-30T18:31:10+00:00\n"
 "PO-Revision-Date: 2026-11-11 12:00+0100\n"
 "Last-Translator: Baudouin\n"
 "Language-Team: Français\n"
@@ -29,11 +29,12 @@ msgstr ""
 #: style.css
 msgid ""
 "A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted "
-"Work Sans and Source Serif 4 fonts, no JavaScript, one primary menu and an "
-"optional sidebar: without widgets, the layout switches to a single column."
+"Work Sans and Source Serif 4 fonts, no JavaScript of its own, one primary "
+"menu and an optional sidebar: without widgets, the layout switches to a "
+"single column."
 msgstr ""
 "Thème classique minimal et accessible, d’inspiration Bauhaus. Polices Work "
-"Sans et Source Serif 4 hébergées avec le thème, aucun JavaScript, un menu "
+"Sans et Source Serif 4 hébergées avec le thème, aucun JavaScript propre au thème, un menu "
 "principal et une barre latérale facultative : sans widget, la mise en page "
 "passe sur une colonne."
 
@@ -47,7 +48,7 @@ msgstr ""
 msgid "https://somebaudy.com"
 msgstr ""
 
-#: 404.php:5
+#: 404.php:5 404.php:7
 msgid "Page not found"
 msgstr "Page introuvable"
 
@@ -68,69 +69,73 @@ msgstr[1] "%1$s commentaires"
 msgid "Comments are closed."
 msgstr "Les commentaires sont fermés."
 
-#: functions.php:35 header.php:20
+#: footer.php:4 footer.php:13
+msgid "Footer"
+msgstr "Pied de page"
+
+#: functions.php:36 header.php:20
 msgid "Primary Menu"
 msgstr "Menu principal"
 
-#: functions.php:89 sidebar.php:6
+#: functions.php:96 functions.php:246 sidebar.php:6
 msgid "Sidebar"
 msgstr "Barre latérale"
 
-#: functions.php:91
+#: functions.php:98
 msgid "Add widgets here."
 msgstr "Widgets de la barre latérale."
 
-#: functions.php:120
+#: functions.php:127
 msgid "Featured"
 msgstr "À la une"
 
-#: functions.php:143
+#: functions.php:150
 msgid "by"
 msgstr "par"
 
 #. translators: %s: post publication date.
-#: functions.php:172
+#: functions.php:179
 #, php-format
 msgid "Post from %s"
 msgstr "Billet du %s"
 
-#: functions.php:191
+#: functions.php:198
 msgid "Categories:"
 msgstr "Catégories :"
 
-#: functions.php:198
+#: functions.php:205
 msgid "Tags:"
 msgstr "Étiquettes :"
 
-#: functions.php:208
+#: functions.php:215
 msgid "Previous post"
 msgstr "Article précédent"
 
-#: functions.php:209
+#: functions.php:216
 msgid "Next post"
 msgstr "Article suivant"
 
-#: functions.php:210
+#: functions.php:217
 msgid "Adjacent posts"
 msgstr "Articles voisins"
 
-#: functions.php:211
+#: functions.php:218
 msgid "Post navigation"
 msgstr "Navigation entre les articles"
 
-#: functions.php:224
+#: functions.php:231
 msgid "Newer posts"
 msgstr "Articles plus récents"
 
-#: functions.php:225
+#: functions.php:232
 msgid "Older posts"
 msgstr "Articles plus anciens"
 
-#: functions.php:226
+#: functions.php:233
 msgid "Posts"
 msgstr "Articles"
 
-#: functions.php:227
+#: functions.php:234
 msgid "Posts navigation"
 msgstr "Navigation des articles"
 
@@ -144,7 +149,7 @@ msgstr "Aller au contenu"
 msgid "Search results for: %s"
 msgstr "Résultats de recherche pour : %s"
 
-#: template-parts/content-none.php:4
+#: template-parts/content-none.php:4 template-parts/content-none.php:6
 msgid "Nothing found"
 msgstr "Aucun contenu trouvé"
 
