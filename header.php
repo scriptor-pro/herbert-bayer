@@ -15,7 +15,16 @@
   $herbert_bayer_title_tag = (is_front_page() && is_home()) ? 'h1' : 'p';
   ?>
   <<?php echo tag_escape($herbert_bayer_title_tag); ?> class="site-title">
-    <a href="<?php echo esc_url(home_url('/')); ?>" rel="home"><?php bloginfo('name'); ?></a>
+    <a href="<?php echo esc_url(home_url('/')); ?>" rel="home"><?php
+      // Logo dans le même lien que le nom du site : un seul lien vers l'accueil,
+      // nommé par le texte. Le logo est donc décoratif (alt vide).
+      if (has_custom_logo()) {
+          echo wp_get_attachment_image((int) get_theme_mod('custom_logo'), 'full', false, [
+              'class' => 'custom-logo',
+              'alt' => '',
+          ]);
+      }
+      ?><span class="site-title-text"><?php bloginfo('name'); ?></span></a>
   </<?php echo tag_escape($herbert_bayer_title_tag); ?>>
   <nav class="site-nav" aria-label="<?php esc_attr_e('Primary Menu', 'herbert-bayer'); ?>">
     <?php

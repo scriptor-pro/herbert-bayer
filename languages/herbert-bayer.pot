@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Herbert Bayer 0.4.2\n"
+"Project-Id-Version: Herbert Bayer 0.4.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/herbert-bayer\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T18:31:10+00:00\n"
+"POT-Creation-Date: 2026-11-30T18:40:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: herbert-bayer\n"
@@ -66,72 +66,72 @@ msgstr ""
 msgid "Footer"
 msgstr ""
 
-#: functions.php:36
-#: header.php:20
+#: functions.php:42
+#: header.php:29
 msgid "Primary Menu"
 msgstr ""
 
-#: functions.php:96
-#: functions.php:246
+#: functions.php:102
+#: functions.php:252
 #: sidebar.php:6
 msgid "Sidebar"
 msgstr ""
 
-#: functions.php:98
+#: functions.php:104
 msgid "Add widgets here."
 msgstr ""
 
-#: functions.php:127
+#: functions.php:133
 msgid "Featured"
 msgstr ""
 
-#: functions.php:150
+#: functions.php:156
 msgid "by"
 msgstr ""
 
 #. translators: %s: post publication date.
-#: functions.php:179
+#: functions.php:185
 #, php-format
 msgid "Post from %s"
 msgstr ""
 
-#: functions.php:198
+#: functions.php:204
 msgid "Categories:"
 msgstr ""
 
-#: functions.php:205
+#: functions.php:211
 msgid "Tags:"
 msgstr ""
 
-#: functions.php:215
+#: functions.php:221
 msgid "Previous post"
 msgstr ""
 
-#: functions.php:216
+#: functions.php:222
 msgid "Next post"
 msgstr ""
 
-#: functions.php:217
+#: functions.php:223
 msgid "Adjacent posts"
 msgstr ""
 
-#: functions.php:218
+#: functions.php:224
 msgid "Post navigation"
 msgstr ""
 
-#: functions.php:231
+#: functions.php:237
 msgid "Newer posts"
 msgstr ""
 
-#: functions.php:232
+#: functions.php:238
 msgid "Older posts"
 msgstr ""
 
-#: functions.php:233
+#: functions.php:239
 msgid "Posts"
 msgstr ""
 
-#: functions.php:234
+#: functions.php:240
 msgid "Posts navigation"
 msgstr ""
 

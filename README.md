@@ -13,6 +13,7 @@ Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.1 AA) et sa
 - Typographie : Work Sans et Source Serif 4, hébergées avec le thème (dossier `fonts/`, sous-ensembles latin et latin-ext) : aucun service extérieur n'est contacté.
 - Textes de l'interface en anglais, traduction française incluse (dossier `languages/`).
 - Un menu (« Menu principal ») et une barre latérale ; sans widget, la mise en page passe sur une colonne.
+- Logo personnalisé facultatif, affiché devant le nom du site.
 - Images à la une et intégrations responsives.
 - Pagination numérotée des listes d'articles (accueil, archives, recherche), et préchargement des deux polices principales.
 - Lien vers la page de confidentialité dans le pied de page (page désignée dans *Réglages > Confidentialité*).

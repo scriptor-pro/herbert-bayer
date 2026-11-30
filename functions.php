@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.4.2');
+    define('HERBERT_BAYER_VERSION', '0.4.3');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.
@@ -19,6 +19,12 @@ function herbert_bayer_setup(): void
     add_theme_support('automatic-feed-links');
     add_theme_support('post-thumbnails');
     add_theme_support('responsive-embeds');
+    add_theme_support('custom-logo', [
+        'height' => 96,
+        'width' => 96,
+        'flex-height' => true,
+        'flex-width' => true,
+    ]);
     add_theme_support('editor-styles');
     add_editor_style([HERBERT_BAYER_FONTS_CSS, 'style.css']);
     add_theme_support('html5', [

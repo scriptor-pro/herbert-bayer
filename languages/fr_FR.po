@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Herbert Bayer 0.4.2\n"
+"Project-Id-Version: Herbert Bayer 0.4.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/herbert-bayer\n"
-"POT-Creation-Date: 2026-11-30T18:31:10+00:00\n"
+"POT-Creation-Date: 2026-11-30T18:40:17+00:00\n"
 "PO-Revision-Date: 2026-11-11 12:00+0100\n"
 "Last-Translator: Baudouin\n"
 "Language-Team: Français\n"
@@ -34,9 +34,9 @@ msgid ""
 "single column."
 msgstr ""
 "Thème classique minimal et accessible, d’inspiration Bauhaus. Polices Work "
-"Sans et Source Serif 4 hébergées avec le thème, aucun JavaScript propre au thème, un menu "
-"principal et une barre latérale facultative : sans widget, la mise en page "
-"passe sur une colonne."
+"Sans et Source Serif 4 hébergées avec le thème, aucun JavaScript propre au "
+"thème, un menu principal et une barre latérale facultative : sans widget, la "
+"mise en page passe sur une colonne."
 
 #. Author of the theme
 #: style.css
@@ -73,69 +73,69 @@ msgstr "Les commentaires sont fermés."
 msgid "Footer"
 msgstr "Pied de page"
 
-#: functions.php:36 header.php:20
+#: functions.php:42 header.php:29
 msgid "Primary Menu"
 msgstr "Menu principal"
 
-#: functions.php:96 functions.php:246 sidebar.php:6
+#: functions.php:102 functions.php:252 sidebar.php:6
 msgid "Sidebar"
 msgstr "Barre latérale"
 
-#: functions.php:98
+#: functions.php:104
 msgid "Add widgets here."
 msgstr "Widgets de la barre latérale."
 
-#: functions.php:127
+#: functions.php:133
 msgid "Featured"
 msgstr "À la une"
 
-#: functions.php:150
+#: functions.php:156
 msgid "by"
 msgstr "par"
 
 #. translators: %s: post publication date.
-#: functions.php:179
+#: functions.php:185
 #, php-format
 msgid "Post from %s"
 msgstr "Billet du %s"
 
-#: functions.php:198
+#: functions.php:204
 msgid "Categories:"
 msgstr "Catégories :"
 
-#: functions.php:205
+#: functions.php:211
 msgid "Tags:"
 msgstr "Étiquettes :"
 
-#: functions.php:215
+#: functions.php:221
 msgid "Previous post"
 msgstr "Article précédent"
 
-#: functions.php:216
+#: functions.php:222
 msgid "Next post"
 msgstr "Article suivant"
 
-#: functions.php:217
+#: functions.php:223
 msgid "Adjacent posts"
 msgstr "Articles voisins"
 
-#: functions.php:218
+#: functions.php:224
 msgid "Post navigation"
 msgstr "Navigation entre les articles"
 
-#: functions.php:231
+#: functions.php:237
 msgid "Newer posts"
 msgstr "Articles plus récents"
 
-#: functions.php:232
+#: functions.php:238
 msgid "Older posts"
 msgstr "Articles plus anciens"
 
-#: functions.php:233
+#: functions.php:239
 msgid "Posts"
 msgstr "Articles"
 
-#: functions.php:234
+#: functions.php:240
 msgid "Posts navigation"
 msgstr "Navigation des articles"
 

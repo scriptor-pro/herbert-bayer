@@ -4,7 +4,7 @@ Theme URI: https://github.com/scriptor-pro/herbert-bayer
 Author: Baudouin
 Author URI: https://somebaudy.com
 Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript of its own, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
-Version: 0.4.2
+Version: 0.4.3
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -138,6 +138,17 @@ video {
 .site-title a {
   color: var(--color-text);
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* Logo (Apparence > Personnaliser > Identité du site) : hauteur limitée, proportions gardées. */
+.custom-logo {
+  display: block;
+  max-height: 3rem;
+  width: auto;
+  height: auto;
 }
 
 .site-nav ul {

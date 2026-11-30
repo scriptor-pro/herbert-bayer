@@ -3,7 +3,7 @@ Contributors: baudouinvh
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.2
+Stable tag: 0.4.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -17,6 +17,7 @@ Herbert Bayer is a classic (PHP) theme for blogs and personal writing, inspired 
 * Accessibility: skip link, visible focus, one `h1` per page, checked colour contrast (WCAG 2.1 AA).
 * Self-hosted fonts (Work Sans and Source Serif 4, Latin and Latin Extended subsets): no external service is contacted.
 * One primary menu and an optional sidebar. Without widgets, the layout switches to a single column.
+* Optional custom logo, shown before the site title.
 * Featured images and responsive embeds.
 * Link to the privacy policy page in the footer, when one is set in Settings > Privacy.
 * Post byline ("by Author") linking to the author archive.
@@ -40,6 +41,9 @@ No. The theme does not track visitors, set cookies or contact any external servi
 The sidebar only appears when it contains widgets (Appearance > Widgets).
 
 == Changelog ==
+
+= 0.4.3 =
+* Custom logo (Appearance > Customize > Site Identity), shown before the site title in the same link.
 
 = 0.4.2 =
 * accessibility.txt accessibility statement.
