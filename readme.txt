@@ -3,7 +3,7 @@ Contributors: baudouinvh
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.3
+Stable tag: 0.4.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,10 @@ No. The theme does not track visitors, set cookies or contact any external servi
 The sidebar only appears when it contains widgets (Appearance > Widgets).
 
 == Changelog ==
+
+= 0.4.4 =
+* Preformatted text wraps long lines instead of scrolling, so no region needs keyboard scrolling.
+* Comment date links are at least 24px tall (WCAG 2.5.8 target size).
 
 = 0.4.3 =
 * Custom logo (Appearance > Customize > Site Identity), shown before the site title in the same link.

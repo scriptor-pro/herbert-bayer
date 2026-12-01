@@ -4,7 +4,7 @@ Theme URI: https://github.com/scriptor-pro/herbert-bayer
 Author: Baudouin
 Author URI: https://somebaudy.com
 Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript of its own, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
-Version: 0.4.3
+Version: 0.4.4
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -433,13 +433,14 @@ video {
   background: #f2f2f2;
   padding: var(--space-1);
   border-radius: var(--radius);
-  overflow-x: auto;
 }
 
-/* Un <pre> sans bloc défile dans son cadre : la page ne s'élargit pas. */
+/* Les longues lignes d'un <pre> passent à la ligne : la page ne s'élargit pas
+   et aucune zone ne défile (une zone défilante doit être atteignable au clavier). */
 pre {
   max-width: 100%;
-  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .comments {
@@ -473,6 +474,13 @@ pre {
 .comment-meta {
   font-size: 0.9rem;
   color: #444444;
+}
+
+/* Cible d'au moins 24 px de haut pour le lien de date (WCAG 2.5.8). */
+.comment-metadata a {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 24px;
 }
 
 .comment-reply-link,
