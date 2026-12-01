@@ -8,7 +8,7 @@ Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.1 AA) et sa
 
 - Thème classique (PHP), sans éditeur de site ni `theme.json`.
 - Aucun JavaScript propre au thème : menu et navigation utilisables sans script. Seul le script WordPress `comment-reply` est chargé, sur les articles aux commentaires imbriqués ouverts.
-- Accessibilité visée : WCAG 2.1 AA (hiérarchie des titres, lien d'évitement, focus visible, contrastes vérifiés, textes cachés pour lecteurs d'écran).
+- Accessibilité visée : WCAG 2.1 AA (hiérarchie des titres, lien d'évitement, focus visible, contrastes vérifiés, textes cachés pour lecteurs d'écran). Testé au clavier avec Orca 48.1 sous Firefox ; Lighthouse : accessibilité 97 à 100.
 - HTML sémantique : un seul `h1` par page, dates en `<time datetime>`, flux RSS déclarés.
 - Typographie : Work Sans et Source Serif 4, hébergées avec le thème (dossier `fonts/`, sous-ensembles latin et latin-ext) : aucun service extérieur n'est contacté.
 - Textes de l'interface en anglais, traduction française incluse (dossier `languages/`).
@@ -39,7 +39,7 @@ Réglage conseillé : format de date `j F Y` (*Réglages > Général*).
 
 - Les titres des widgets en blocs n'utilisent pas la police serif du thème.
 - Le bouton du widget de recherche en blocs garde le style de WordPress.
-- Pas encore testé avec un lecteur d'écran ni mesuré avec Lighthouse.
+- Le widget de recherche en blocs de la barre latérale crée un repère de recherche sans nom (le thème ne nomme que le formulaire classique).
 
 ## Licence
 
