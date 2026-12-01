@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.4.4');
+    define('HERBERT_BAYER_VERSION', '0.4.5');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.
@@ -255,3 +255,48 @@ function herbert_bayer_search_form_args(array $args): array
     return $args;
 }
 add_filter('search_form_args', 'herbert_bayer_search_form_args');
+
+/*
+ * Même nom pour le bloc Recherche placé en widget dans la barre latérale : le
+ * bloc ne passe pas par get_search_form(). Le nom n'est ajouté que pendant
+ * l'affichage de la barre latérale, et seulement si le formulaire n'en a pas.
+ */
+function herbert_bayer_in_sidebar(?bool $set = null): bool
+{
+    static $in_sidebar = false;
+
+    if (null !== $set) {
+        $in_sidebar = $set;
+    }
+
+    return $in_sidebar;
+}
+add_action('dynamic_sidebar_before', function ($index): void {
+    if ('sidebar-1' === $index) {
+        herbert_bayer_in_sidebar(true);
+    }
+});
+add_action('dynamic_sidebar_after', function ($index): void {
+    if ('sidebar-1' === $index) {
+        herbert_bayer_in_sidebar(false);
+    }
+});
+
+function herbert_bayer_name_search_block(string $content): string
+{
+    if (!herbert_bayer_in_sidebar()) {
+        return $content;
+    }
+
+    $form = new WP_HTML_Tag_Processor($content);
+    if ($form->next_tag(['tag_name' => 'form'])
+        && 'search' === $form->get_attribute('role')
+        && null === $form->get_attribute('aria-label')
+        && null === $form->get_attribute('aria-labelledby')) {
+        $form->set_attribute('aria-label', __('Sidebar', 'herbert-bayer'));
+        return $form->get_updated_html();
+    }
+
+    return $content;
+}
+add_filter('render_block_core/search', 'herbert_bayer_name_search_block');
