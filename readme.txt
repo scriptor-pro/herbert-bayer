@@ -3,7 +3,7 @@ Contributors: baudouinvh
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.4.5
+Stable tag: 0.4.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,10 @@ No. The theme does not track visitors, set cookies or contact any external servi
 The sidebar only appears when it contains widgets (Appearance > Widgets).
 
 == Changelog ==
+
+= 0.4.6 =
+* Long words in titles (post, page, post navigation, comments, widgets, site title) wrap instead of making the page scroll sideways.
+* Nested comment replies have no list numbers and a smaller indent, so they stay readable at 400% zoom.
 
 = 0.4.5 =
 * The Search block used as a sidebar widget has an accessible name, like the classic search form.

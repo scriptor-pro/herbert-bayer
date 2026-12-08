@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.4.5');
+    define('HERBERT_BAYER_VERSION', '0.4.6');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.

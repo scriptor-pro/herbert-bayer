@@ -4,7 +4,7 @@ Theme URI: https://github.com/scriptor-pro/herbert-bayer
 Author: Baudouin
 Author URI: https://somebaudy.com
 Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript of its own, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
-Version: 0.4.5
+Version: 0.4.6
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -253,6 +253,17 @@ video {
   margin: 0 0 var(--space-1);
 }
 
+/* Un mot plus long que la ligne passe à la ligne : la page ne défile pas
+   sur le côté (WCAG 1.4.10). « anywhere » plutôt que « break-word » parce
+   que .nav-title est dans une rangée flex. */
+.site-title,
+.entry-title,
+.nav-title,
+.comments-title,
+.widget-title {
+  overflow-wrap: anywhere;
+}
+
 .entry-meta {
   font-size: 0.95rem;
   color: #444444;
@@ -465,6 +476,14 @@ pre {
   border-left: 4px solid var(--color-primary-blue);
   padding-left: var(--space-2);
   margin-bottom: var(--space-2);
+}
+
+/* Réponses imbriquées : pas de numéros, retrait réduit (le trait bleu et la
+   marge du li suffisent à montrer le niveau). */
+.comment-list .children {
+  list-style: none;
+  padding-left: var(--space-1);
+  margin: var(--space-2) 0 0;
 }
 
 .comment-body {
@@ -715,6 +734,15 @@ input[type="submit"]:hover {
 
   .entry-title {
     font-size: 1.6rem;
+  }
+
+  /* Écran étroit ou zoom à 400 % : retrait minimal à chaque niveau de réponse. */
+  .comment-list .children {
+    padding-left: 0;
+  }
+
+  .comment-list li {
+    padding-left: var(--space-1);
   }
 }
 
