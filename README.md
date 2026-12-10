@@ -1,6 +1,6 @@
 # Herbert Bayer
 
-Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.1 AA) et sans JavaScript propre.
+Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.2 AA) et sans JavaScript propre.
 
 ![Capture d'écran du thème](screenshot.png)
 
@@ -8,7 +8,7 @@ Thème WordPress classique d'inspiration Bauhaus, accessible (WCAG 2.1 AA) et sa
 
 - Thème classique (PHP), sans éditeur de site ni `theme.json`.
 - Aucun JavaScript propre au thème : menu et navigation utilisables sans script. Seul le script WordPress `comment-reply` est chargé, sur les articles aux commentaires imbriqués ouverts.
-- Accessibilité visée : WCAG 2.1 AA (hiérarchie des titres, lien d'évitement, focus visible, contrastes vérifiés, textes cachés pour lecteurs d'écran). Testé au clavier avec Orca 48.1 sous Firefox ; Lighthouse : accessibilité 97 à 100.
+- Accessibilité visée : WCAG 2.2 AA (hiérarchie des titres, lien d'évitement, focus visible, contrastes vérifiés, textes cachés pour lecteurs d'écran). Testé au clavier avec Orca 48.1 sous Firefox ; Lighthouse : accessibilité 97 à 100.
 - HTML sémantique : un seul `h1` par page, dates en `<time datetime>`, flux RSS déclarés.
 - Typographie : Work Sans et Source Serif 4, hébergées avec le thème (dossier `fonts/`, sous-ensembles latin et latin-ext) : aucun service extérieur n'est contacté.
 - Textes de l'interface en anglais, traduction française incluse (dossier `languages/`).
