@@ -1,6 +1,6 @@
 <?php
 ?>
-</main>
+</div>
 <footer class="site-footer" aria-label="<?php esc_attr_e('Footer', 'herbert-bayer'); ?>">
   <div class="footer-inner">
     <p><?php bloginfo('name'); ?> &mdash; <?php echo esc_html(wp_date('Y')); ?><?php

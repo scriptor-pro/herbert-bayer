@@ -2,7 +2,7 @@
 get_header();
 ?>
 <div class="content-grid">
-  <div class="content-area">
+  <main id="content" class="content-area">
     <?php
     if (have_posts()) :
         while (have_posts()) :
@@ -15,7 +15,7 @@ get_header();
         endwhile;
     endif;
     ?>
-  </div>
+  </main>
   <?php get_sidebar(); ?>
 </div>
 <?php

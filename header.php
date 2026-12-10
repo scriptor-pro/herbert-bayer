@@ -36,4 +36,4 @@
     ?>
   </nav>
 </header>
-<main id="content" class="layout">
+<div class="layout">

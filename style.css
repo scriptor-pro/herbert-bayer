@@ -4,9 +4,9 @@ Theme URI: https://github.com/scriptor-pro/herbert-bayer
 Author: Baudouin
 Author URI: https://somebaudy.com
 Description: A minimal, accessible classic theme inspired by the Bauhaus. Self-hosted Work Sans and Source Serif 4 fonts, no JavaScript of its own, one primary menu and an optional sidebar: without widgets, the layout switches to a single column.
-Version: 0.4.6
+Version: 0.4.7
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -125,6 +125,9 @@ video {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  /* Un menu trop long pour tenir à côté du titre passe sur la ligne
+     suivante au lieu d'écraser le nom du site. */
+  flex-wrap: wrap;
   gap: var(--space-2);
 }
 
@@ -370,6 +373,9 @@ video {
   background: var(--color-text);
   color: var(--color-bg);
   border-radius: var(--radius);
+  /* Invisible d'ordinaire ; en mode contraste élevé, le fond disparaît et
+     cette bordure prend la couleur du texte : la page courante reste encadrée. */
+  border: 2px solid transparent;
 }
 
 .pagination .page-numbers.dots {
@@ -392,6 +398,44 @@ video {
 .wp-block-video,
 .wp-block-embed {
   margin: var(--space-2) 0;
+}
+
+/*
+ * Légendes de galerie sous l'image, en texte foncé. WordPress les pose sur
+ * l'image (texte blanc sur un dégradé : contraste impossible à garantir) et
+ * les coupe à la hauteur de l'image avec une barre de défilement qu'on ne peut
+ * pas atteindre au clavier (WCAG 2.1.1). Galeries récentes et anciennes.
+ */
+.wp-block-gallery.has-nested-images figure.wp-block-image figcaption,
+.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item figcaption,
+.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item figcaption {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  background: none;
+  color: var(--color-text);
+  text-shadow: none;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  padding: var(--space-1) 0 0;
+  margin: 0;
+  will-change: auto;
+  /* Galeries de 7 ou 8 colonnes, texte agrandi : un mot plus large que la
+     colonne passe à la ligne au lieu d'élargir la page (WCAG 1.4.10). */
+  overflow-wrap: anywhere;
+}
+
+/* Flou posé par WordPress sous la légende : inutile quand elle est sous l'image. */
+.wp-block-gallery.has-nested-images figure.wp-block-image:has(figcaption)::before {
+  content: none;
+}
+
+/* Anciennes galeries : image puis légende, l'une sous l'autre. */
+.blocks-gallery-grid:not(.has-nested-images) .blocks-gallery-item figure,
+.wp-block-gallery:not(.has-nested-images) .blocks-gallery-item figure {
+  flex-direction: column;
+  align-items: stretch;
 }
 
 .wp-block-quote {
@@ -581,6 +625,40 @@ input[type="submit"]:hover {
   padding: 0.4rem 0.6rem;
   border: 1px solid var(--color-input-border);
   border-radius: var(--radius);
+}
+
+/*
+ * Bloc Recherche (widget en blocs) : même champ et même bouton que le
+ * formulaire classique. WordPress donne au champ un filet #949494 (2,9:1 sur
+ * le fond de la barre latérale, sous les 3:1 de WCAG 1.4.11) et au bouton
+ * aucune bordure : en mode contraste élevé, il ne ressemblait plus à un bouton.
+ */
+.wp-block-search .wp-block-search__input,
+.wp-block-search__button-inside .wp-block-search__inside-wrapper {
+  border-color: var(--color-input-border);
+  border-radius: var(--radius);
+}
+
+.wp-block-search .wp-block-search__button {
+  border: 1px solid var(--color-button-border);
+  border-radius: var(--radius);
+  background: var(--color-button-bg);
+  color: var(--color-button-text);
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
+.wp-block-search .wp-block-search__button:hover {
+  background: var(--color-button-hover);
+}
+
+/* Nuage d'étiquettes : chaque lien fait au moins 24 × 24 px (WCAG 2.5.8),
+   même les plus petites étiquettes (8 pt, taille imposée par WordPress). */
+.wp-block-tag-cloud a,
+.tagcloud a {
+  display: inline-block;
+  min-width: 24px;
+  min-height: 24px;
 }
 
 .notice {

@@ -1,7 +1,7 @@
 <?php
 
 if (!defined('HERBERT_BAYER_VERSION')) {
-    define('HERBERT_BAYER_VERSION', '0.4.6');
+    define('HERBERT_BAYER_VERSION', '0.4.7');
 }
 
 // Polices hébergées avec le thème : aucun service extérieur n'est contacté.
@@ -242,13 +242,15 @@ function herbert_bayer_posts_pagination(): void
 }
 
 /*
- * Nom accessible par défaut des formulaires de recherche qui n'en reçoivent pas
- * (widget Recherche de la barre latérale) : chaque landmark de recherche d'une
- * page garde ainsi un nom distinct de celui du pied de page.
+ * Nom accessible par défaut des formulaires de recherche de la barre latérale
+ * qui n'en reçoivent pas (widget Recherche) : chaque landmark de recherche
+ * d'une page garde ainsi un nom distinct de celui du pied de page. Les
+ * formulaires affichés ailleurs (par une extension, dans le contenu) ne sont
+ * pas touchés.
  */
 function herbert_bayer_search_form_args(array $args): array
 {
-    if (empty($args['aria_label'])) {
+    if (herbert_bayer_in_sidebar() && empty($args['aria_label'])) {
         $args['aria_label'] = __('Sidebar', 'herbert-bayer');
     }
 

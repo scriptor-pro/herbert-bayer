@@ -38,7 +38,6 @@ Réglage conseillé : format de date `j F Y` (*Réglages > Général*).
 ## Limites connues
 
 - Les titres des widgets en blocs n'utilisent pas la police serif du thème.
-- Le bouton du widget de recherche en blocs garde le style de WordPress.
 
 ## Licence
 

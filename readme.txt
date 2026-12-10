@@ -1,9 +1,9 @@
 === Herbert Bayer ===
 Contributors: baudouinvh
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.6
+Stable tag: 0.4.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,16 @@ No. The theme does not track visitors, set cookies or contact any external servi
 The sidebar only appears when it contains widgets (Appearance > Widgets).
 
 == Changelog ==
+
+= 0.4.7 =
+* A long menu (for example the list of all pages when no menu is assigned) moves below the site title instead of squeezing it.
+* The "Sidebar" accessible name is given only to search forms printed in the sidebar, not to search forms printed elsewhere by plugins.
+* Tags in the tag cloud are at least 24 by 24 pixels (WCAG 2.5.8 target size).
+* Gallery captions sit below the image in dark text, instead of white text on the image inside a box that scrolls but cannot be reached with the keyboard.
+* The Search block (sidebar widget) uses the theme's field and button: its field border has enough contrast and its button keeps a visible border in high contrast mode.
+* The sidebar is no longer inside the main landmark: the main landmark holds only the content of the page.
+* The current page in the posts pagination stays framed in high contrast mode.
+* Tested up to WordPress 7.2.
 
 = 0.4.6 =
 * Long words in titles (post, page, post navigation, comments, widgets, site title) wrap instead of making the page scroll sideways.
